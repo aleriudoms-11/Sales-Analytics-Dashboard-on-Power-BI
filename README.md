@@ -174,7 +174,7 @@ This new measure (along with conditional formatting) will help us determine whic
 ![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/show%20details.png)
 
 
-![Mona]()
+![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/product%20detail.png)
 
 
-![Mona]()
+![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/sales%20details.png)
