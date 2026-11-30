@@ -182,5 +182,7 @@ This new measure (along with conditional formatting) will help us determine whic
 
 ## This is our final Dashboard:
 
-![Mona]()
+
+![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/Final%20dash.png)
+
 
