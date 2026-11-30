@@ -158,5 +158,8 @@ Let's add a few more measures so we can get even more interesting insights:
 
 ## This is our Dashboard so far:
 
-![Mona]()
+![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/dashboard%20so%20far.png)
+
+
+
 
