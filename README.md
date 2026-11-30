@@ -162,9 +162,16 @@ Let's add a few more measures so we can get even more interesting insights:
 
 
 ## Let me throw you a new extra measure: ``` Profit Target Indicator = if([Profit %]>[Profit Target], 2, if([profit %]>0.9*[Profit Target],1,0)): ```
-This new measure will help us determine which sales person achieved either: 1) 60% Sales target, 2) at least 90% of the target or 3) Did not reach the 60% profit target:
+This new measure (along with conditional formatting) will help us determine which sales person achieved either: 1) 60% Sales target, 2) at least 90% of the target or 3) Did not reach the 60% profit target:
 
 
 ![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/profit%20target.png)
+
+
+## Ok so now we can create a Salesperson & Product Performance table to include in our insights dashboard. For that we are going to use Bookmarks so we can flick between these two reports:
+
+
+![Mona]()
+
 
 
