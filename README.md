@@ -178,3 +178,9 @@ This new measure (along with conditional formatting) will help us determine whic
 
 
 ![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/sales%20details.png)
+
+
+## This is our final Dashboard:
+
+![Mona]()
+
