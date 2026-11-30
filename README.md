@@ -165,6 +165,6 @@ Let's add a few more measures so we can get even more interesting insights:
 This new measure will help us determine which sales person achieved either: 1) 60% Sales target, 2) at least 90% of the target or 3) Did not reach the 60% profit target:
 
 
-![Mona]()
+![Mona](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/Images/profit%20target.png)
 
 
